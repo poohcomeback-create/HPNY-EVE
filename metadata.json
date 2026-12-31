@@ -1,0 +1,6 @@
+{
+  "name": "For Eve · New Year Surprise 2027",
+  "description": "เว็บไซต์เซอร์ไพรส์ปีใหม่ 2027 แบบ Interactive ที่ตั้งใจทำมาให้สำหรับอีฟ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
